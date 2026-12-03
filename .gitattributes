@@ -1,0 +1,6 @@
+# Force LF so Makefile / shell scripts / C files never get CRLF on Windows
+* text=auto eol=lf
+*.sh   text eol=lf
+Makefile text eol=lf
+*.png  binary
+*.zip  binary

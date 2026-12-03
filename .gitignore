@@ -1,0 +1,12 @@
+build/
+*.exe
+test_algorithms
+memmgr
+test_tsan
+test_asan
+memmgr_tsan
+memmgr_asan
+results/*.csv
+results/*.png
+results/selfcheck_report.txt
+results/logs/

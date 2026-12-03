@@ -1,0 +1,40 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug test_algorithms",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/test_algorithms",
+      "cwd": "${workspaceFolder}",
+      "MIMode": "gdb",
+      "preLaunchTask": "build",
+      "windows": {
+        "program": "${workspaceFolder}/test_algorithms.exe",
+        "miDebuggerPath": "C:/msys64/ucrt64/bin/gdb.exe"
+      }
+    },
+    {
+      "name": "Debug memmgr (WSL, follow child processes)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/memmgr",
+      "cwd": "${workspaceFolder}",
+      "MIMode": "gdb",
+      "preLaunchTask": "build",
+      "setupCommands": [
+        {
+          "text": "-gdb-set follow-fork-mode child"
+        },
+        {
+          "text": "-gdb-set detach-on-fork off"
+        }
+      ],
+      "args": [
+        "2",
+        "8",
+        "all"
+      ]
+    }
+  ]
+}

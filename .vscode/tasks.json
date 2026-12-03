@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "windows": {
+    "options": {
+      "env": { "MSYSTEM": "UCRT64", "CHERE_INVOKING": "1" },
+      "shell": { "executable": "C:\\msys64\\usr\\bin\\bash.exe", "args": ["--login", "-c"] }
+    }
+  },
+  "tasks": [
+    { "label": "build",     "type": "shell", "command": "make all",   "group": { "kind": "build", "isDefault": true }, "problemMatcher": ["$gcc"] },
+    { "label": "test",      "type": "shell", "command": "make test",  "group": { "kind": "test",  "isDefault": true }, "problemMatcher": ["$gcc"] },
+    { "label": "selfcheck", "type": "shell", "command": "bash scripts/selfcheck.sh", "problemMatcher": [] },
+    { "label": "clean",     "type": "shell", "command": "make clean", "problemMatcher": [] }
+  ]
+}
